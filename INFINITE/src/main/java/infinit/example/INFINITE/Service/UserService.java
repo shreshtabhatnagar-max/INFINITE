@@ -69,7 +69,7 @@ public class UserService {
     public String registerUser(UserRequestDto userRequestDto) {
         User user = new User();
         log.info("DTO Data:{}",userRequestDto);
-        //log.info("This is our data ");
+        log.info("This is our data ");
         //log.warn("Invalid Syntax");
         //System.out.println(userRequestDto);
         user.setName(userRequestDto.getName());
