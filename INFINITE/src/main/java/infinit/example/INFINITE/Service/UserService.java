@@ -68,7 +68,7 @@ public class UserService {
 
     public String registerUser(UserRequestDto userRequestDto) {
         User user = new User();
-        log.info("DTO Data:{}",userRequestDto);
+        log.info("DTO Data:{}", userRequestDto);
         log.info("This is our data ");
         //log.warn("Invalid Syntax");
         //System.out.println(userRequestDto);
@@ -86,6 +86,9 @@ public class UserService {
         return "User Register Sucessfully";
     }
 
+    public void deleteNullEducationUsers() {
+        userRepository.deleteUserWithNullEducation();
+    }
 
     public User createUser(UserRequestDto dto) {
         System.out.println("API HIT");

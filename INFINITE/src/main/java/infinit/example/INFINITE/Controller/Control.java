@@ -41,10 +41,10 @@ public class Control {
         return userService.updateUser(id, dto);
     }
 
-    @DeleteMapping("/user/{id}")
-    public String deleteUser(@PathVariable Long id) {
-        userService.deleteUser(id);
-        return "User deleted successfully";
+    @DeleteMapping("/delete-null-education")
+    public String deleteNullEducation() {
+        userService.deleteNullEducationUsers();
+        return "Deleted User Where Education Is Null";
     }
 }
 

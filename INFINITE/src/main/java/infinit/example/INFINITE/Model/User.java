@@ -23,5 +23,4 @@ public class User {
     private String dob;
     private String aim;
     private int age;
-
 }

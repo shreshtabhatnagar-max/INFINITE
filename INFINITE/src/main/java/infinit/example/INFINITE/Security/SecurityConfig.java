@@ -14,8 +14,8 @@ public class SecurityConfig {
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
         http.csrf(csrf -> csrf.disable())
                 .authorizeHttpRequests(auth -> auth
-                        .requestMatchers("/api/login","/api/req/user", "/api/user","/api/test").permitAll()
-                        .anyRequest().authenticated()
+                        .requestMatchers("/api/login","/api/req/user","/api/delete-null-education", "/api/user","/api/test").permitAll()
+                        .anyRequest().authenticated().requestMatchers("/**").permitAll()
                 )
                 .httpBasic(Customizer.withDefaults());
 
